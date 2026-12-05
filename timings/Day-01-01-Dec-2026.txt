@@ -1,0 +1,8 @@
+# What I did today - Today, I learned about Today we learned about what is the difference between UI & CLI and how we can understand why we use the CLI command. How to create an Ec2 instance and how to change group security. We learned about the CLI command. Ls, pwd, mkdir, rmdir, touch, rm -r, head, tail, cat, vim and many more commands.
+
+# 2 hours - i saw 1st day of Linux video how to use the Command of CLI and how to connect ec2 with Github.
+
+# 30 mins -  I wrote codes in notepad after that i copied and paste the day1 Dec 2026 file.
+
+# 5 mins - I have commented on 1st day of video.
+
