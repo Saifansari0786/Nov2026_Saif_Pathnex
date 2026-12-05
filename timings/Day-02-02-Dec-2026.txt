@@ -1,0 +1,9 @@
+# What I did today - Today, I learned about hard links and soft links.
+How to change permission and RWX value.
+
+# 2 hours - i saw 2nd day of video how to use the Command of CLI.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the day2 file.
+
+# 5 mins - I have commented on 2nd day of video.
+
