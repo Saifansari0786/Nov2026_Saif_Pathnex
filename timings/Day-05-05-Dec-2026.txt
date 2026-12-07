@@ -1,0 +1,9 @@
+
+# What I did today - Today, we learned the grep and egrep commands, explored Linux disk management commands, and practiced important Linux interview questions to improve our practical knowledge and command-line skills.
+
+# 2 hours - i saw 5th day of video how to use the Command of CLI.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the day5 file.
+
+# 5 mins - I have commented on 5th day of video.
+
