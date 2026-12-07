@@ -1,0 +1,7 @@
+# What I did today - Today, we learned Git basics and practiced commands like clone, push, pull, commit, fetch, rebase, merge, fork, checkout, and branching. Thank you, Bhaiya!
+
+# 2 hours - i saw 6th day of video how to use the Command of CLI.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Github video.
