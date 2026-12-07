@@ -1,0 +1,8 @@
+# What I did today - Today, I learned about the day of 4th class Linux, how to create a user and group why we use to sudo command and i learn about more commands.
+
+# 2 hours - i saw 4th day of video how to use the Command of CLI.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the day4 file.
+
+# 5 mins - I have commented on 4th day of video.
+
