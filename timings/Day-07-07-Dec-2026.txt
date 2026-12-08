@@ -1,0 +1,9 @@
+# What I did today - Today, I learned about Amazon basic fundamentals of Iaas, Paas, Saas. including On-Premises vs Cloud environments, Landing Zones, AWS Control Tower and the basics of Amazon EC2. Thank you, Bhaiya
+
+
+# 2 hours - i saw 7th day of video how to use the Aws Amazon basic fundamentals of Iaas, Paas, Saas. including On-Premises vs Cloud environments, Landing Zones, AWS Control Tower and the basics of Amazon EC2.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Aws day 1 video.
+
